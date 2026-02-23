@@ -1,0 +1,94 @@
+body{
+color: rgb(44, 16, 145);
+background-color: rgb(17, 73, 177);
+font-size: xx-large;
+margin: 1%;
+
+
+}
+ #nav{color: rgb(68, 10, 116);
+text-align:center;
+border: 3px dashed rgb(29, 20, 4);
+background-color: rgb(166, 164, 223);
+width: 300px;
+height: 50px;
+gap: initial;
+}
+#div2{color: rgb(0, 255, 136);
+text-align: left;
+
+
+border: 2px  rebeccapurple;
+font-weight: bold;
+border: 2px initial rgb(223, 169, 23);
+font-size: xx-large;
+}
+#div{color: chocolate;
+font-size: 50px;
+
+
+
+}
+
+
+
+#Flowers{color:  #562F00
+font: size 200px;;
+text-align: center;
+
+}
+#shop{color: #562F00
+
+font: size 200px;}
+#contact{color: darkmagenta;
+font: size 200px;;
+}
+
+#div2{
+font: size 400px;;
+font-style: italic;
+font-weight: 300px;
+font-family: Arial, Helvetica, sans-serif;
+}
+#alt{text-align: right;
+font-size: 50px;
+
+
+
+}
+#img{font: size 200px;}
+#ali{text-align: center;
+color: rgb(10, 2, 17);
+font-size: larger;
+}
+
+
+
+
+text-align:center;
+}
+
+#div3{
+color: rgb(20, 12, 19);
+
+
+}
+#logo{text-align: center;
+font-size: 100px;
+color: black;
+
+}
+#form{color: rgb(18, 32, 32);
+background-color: rgb(8, 143, 153);
+text-align: center;
+}
+#about{text-align: center; 
+background-color: rgb(8, 143, 153);
+padding: 20px;
+}
+#qeru{
+background-color: rgb(81, 158, 221);
+color: rgb(177, 113, 19);
+text-align: center;
+font-size: larger;
+}
